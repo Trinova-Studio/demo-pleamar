@@ -80,3 +80,6 @@ h1,h2{font-family:var(--rot);font-weight:800;line-height:.94;letter-spacing:-.00
 /* Dedos: zonas de toque de 44 px como mínimo */
 @media(max-width:1000px),(pointer:coarse){.logo{padding:6px 0}.enlace,.ya__b>a:not(.boton),.pie a,.micita{display:inline-block;padding:11px 0}.pie{gap:2px 28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Mientras ruedan, las cifras no se parten en dos líneas */
+.rodando{white-space:nowrap}
