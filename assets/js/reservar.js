@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { $, $$, SERV, BARB, CERA, K, lee, guarda, hora, euros, serv, cuando, largo, May, dias, huecos, tubos, horas } = P, q = new URLSearchParams(location.search);
   const cambia = lee(K).find(c => c.id === q.get('cambia')), E = cambia ? { s: cambia.s, b: cambia.b, k: cambia.k, h: null, quien: null } : { s: serv(q.get('s')) ? q.get('s') : '', b: BARB[q.get('b')] ? q.get('b') : null, k: dias(14).includes(q.get('d')) ? q.get('d') : null, h: null, quien: null };

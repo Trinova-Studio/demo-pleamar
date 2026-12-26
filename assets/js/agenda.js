@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { $, $$, BARB, KB, lee, guarda, hora, serv, May, largo, dias, TURNO, fecha, ocupado, nivel, tubos, euros, hoy, ahora } = P; let k = dias()[0]; const z = $('#jornada'), pintaT = tubos($('#tubos'), { estado: () => ({ sel: k }), elige: x => { k = x; pinta(); } });
   function pinta() {

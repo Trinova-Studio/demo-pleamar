@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Secuencia del tarro ligada al scroll. `pasos` son los fotogramas guardados en assets/tarro, en centésimas de segundo desde que se sueltan las piezas.
    Al bajar, caen los dos peines y la tijera; si dejas de bajar a medias, la caída termina sola y el agua se asienta. Solo al volver arriba del todo
    salen otra vez: subir un poco no la rebobina. */

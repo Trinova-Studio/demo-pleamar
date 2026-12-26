@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Las herramientas de precios y barberos llegan a su sitio con el scroll. Tijera y navaja, tumbadas, giran al deslizarse; máquina y brocha, de pie, solo se deslizan.
    Si dejas de bajar a medias, terminan de colocarse solas. Usa `translate` y `rotate`; `transform` queda libre para el ratón. */
 (() => {

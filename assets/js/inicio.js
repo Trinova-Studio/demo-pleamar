@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (() => {
   const { $, $$, SERV, BARB, hora, cuando, May, primero, tubos, horas, dias, largo, euros, hoy, ahora, TURNO, huecos } = P;
   const ir = h => `reservar.html?d=${h.k}&h=${h.h}&b=${h.b}`, ya = primero();

@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Las cifras llegan rodando, como un marcador, y se paran en su valor: de izquierda a derecha y en el orden en que aparecen en pantalla.
    Los números que pasan se pintan con CSS (::before), así que el texto real está siempre completo para lectores de pantalla y buscadores. */
 (() => {

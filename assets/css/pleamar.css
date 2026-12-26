@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 @font-face{font-family:Sofia;src:url(../fuentes/sofia.woff2) format('woff2');font-weight:400 700;font-display:swap}
 @font-face{font-family:SofiaXC;src:url(../fuentes/sofia-xc.woff2) format('woff2');font-weight:600 900;font-display:swap}
 :root{--marino:#0b1b29;--agua:#0077a3;--hondo:#005a80;--claro:#eaf0f3;--raya:#c9d5dc;--suave:#4a5d6b;--rot:SofiaXC,'Arial Narrow',sans-serif;--txt:Sofia,system-ui,sans-serif;--lado:clamp(18px,5vw,84px)}
